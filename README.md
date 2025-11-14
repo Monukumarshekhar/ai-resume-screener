@@ -1,5 +1,9 @@
 # 🤖 AI-Powered Resume Screener
 
+## 🚀 Live Demo
+
+[**Click here to view the live web app!**](https://ai-resume-screener-5n2mu5dngawccaltz4dzty.streamlit.app/)
+
 This is an advanced resume screening tool that goes beyond simple keyword matching. It's a Streamlit web app that uses a **Transformer (Sentence-BERT)** model to perform **semantic search**, ranking resumes based on their *conceptual meaning* against a job description.
 
 ---
